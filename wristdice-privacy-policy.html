@@ -28,11 +28,11 @@
 <body>
   <main>
     <h1>《一骰》隐私政策</h1>
-    <p class="meta">应用包名：com.cnwjz.yitou.watch　开发者：王景震　生效及最近更新日期：2026-11-26</p>
+    <p class="meta">应用包名：com.cnwjz.yitou.watch　开发者：王景震　生效及最近更新日期：2026-12-02</p>
 
     <section aria-labelledby="basic-info">
       <h2 id="basic-info">一、基本信息</h2>
-      <p>《一骰》智能手表与运动手表应用由王景震开发，并支持同开发者名下配套手机端应用《一掷》（包名：com.cnwjz.yizhi.phone）进行跨端购买与永久激活同步。</p>
+      <p>《一骰》智能手表与运动手表应用由王景震开发，并支持同开发者名下配套手机端应用《腕趣伴侣》（HarmonyOS 端：com.cnwjz.yizhi.phone / Android 端：com.cnwjz.yizhi.activator）进行跨端购买与永久激活同步。</p>
       <p>本政策用于说明《一骰》在提供掷骰交互、购买解锁、权益恢复和设备间同步功能时，可能处理的信息、使用目的以及用户可以行使的权利。</p>
     </section>
 
@@ -48,9 +48,8 @@
 
     <section aria-labelledby="iap">
       <h2 id="iap">三、应用内购买与权益恢复</h2>
-      <p><strong>1. 智能手表端直接购买（HUAWEI WATCH 系列）</strong>：支持直接在手表解锁页通过华为应用内购买服务（IAP Kit）和华为收银台完成永久解锁购买与恢复（商品标识：yitou.full_unlock）。手表端仅在本地校验华为返回的签名订单凭据（JWS 订单签名证书链），确认有效后交付永久激活权益。</p>
-      <p><strong>2. 配套手机端购买与同步（GT / FIT 系列及通用兼容）</strong>：支持通过配套手机端《一掷》内的华为应用内购买服务（IAP Kit）完成购买，并通过华为 Wear Engine 将激活状态同步至已配对手表。</p>
-      <p>开发者不直接收集银行卡号、支付密码等敏感支付凭据，仅处理完成商品价格展示、订单核验、权益交付与恢复所必需的交易与订单信息。</p>
+      <p><strong>配套手机端购买与同步（GT / FIT 系列及 HUAWEI WATCH 系列通用）</strong>：手表端《一骰》不直接接入华为应用内购买服务（IAP Kit）。永久解锁（商品标识：<code>yitou.full_unlock</code>）均需在华为应用市场下载并打开同开发者配套手机端应用《腕趣伴侣》（HarmonyOS 端：<code>com.cnwjz.yizhi.phone</code> / Android 端：<code>com.cnwjz.yizhi.activator</code>），通过华为应用内购买服务（IAP Kit）完成购买或恢复，再通过华为 Wear Engine 同步至已配对的 GT / FIT 或 HUAWEI WATCH 手表。</p>
+      <p>手表端与开发者均不直接收集银行卡号、支付密码等敏感支付凭据。</p>
     </section>
 
     <section aria-labelledby="wear-engine">
@@ -70,7 +69,7 @@
       <ul>
         <li>隐私政策同意状态；</li>
         <li>免费体验剩余次数及每日免费刷新日期；</li>
-        <li>永久激活解锁状态及智能手表端本地 IAP 订单交付核验账本。</li>
+        <li>永久激活布尔状态（是否已通过配套手机端同步解锁）。</li>
       </ul>
     </section>
 
@@ -83,17 +82,10 @@
         <li>使用场景：用户在手表前台运行本应用并使用甩腕掷骰功能时。</li>
         <li>处理/保存方式：仅在手表本地实时计算，不持久化记录、不上传给开发者；切入后台立即停止订阅。</li>
       </ul>
-      <p><strong>2. 华为应用内支付订单信息（交易信息 / 订单信息）</strong></p>
-      <ul>
-        <li>信息种类：非消耗型商品（yitou.full_unlock）的华为 IAP 订单标识、购买令牌、商品价格与币种、交易时间及签名订单凭据。</li>
-        <li>使用目的：在智能手表端拉起华为收银台购买、本地验证订单真伪、完成发货确认及后续跨设备/重装恢复已购权益。</li>
-        <li>使用场景：用户在智能手表端进入解锁页购买或点击「恢复已购权益」时。</li>
-        <li>处理/保存方式：由华为 IAP Kit 安全返回并在手表本地完成证书链验签与交付账本记录，不上传至开发者自建服务器。</li>
-      </ul>
-      <p><strong>3. Wear Engine 权益同步信息</strong></p>
+      <p><strong>2. Wear Engine 权益同步信息</strong></p>
       <ul>
         <li>信息种类：永久激活权益同步指令及处理确认结果。</li>
-        <li>使用目的：接收配套手机端已验证的永久解锁状态。</li>
+        <li>使用目的：接收配套手机端《腕趣伴侣》已验证的永久解锁状态。</li>
         <li>使用场景：用户在配套手机端完成购买或点击同步到手表时。</li>
         <li>处理/保存方式：通过华为 Wear Engine 在已配对设备间点对点传输，激活布尔状态保存在手表本地存储。</li>
       </ul>
@@ -101,19 +93,13 @@
 
     <section aria-labelledby="third-party-sharing-list">
       <h2 id="third-party-sharing-list">八、第三方共享个人信息清单</h2>
-      <p><strong>1. 华为应用内支付服务（IAP Kit，华为终端有限公司）</strong></p>
-      <ul>
-        <li>涉及信息：商品查询、发起支付与订单状态确认所需的交易及订单信息。</li>
-        <li>使用目的：为智能手表端用户提供安全合规的华为官方应用内购买与已购恢复服务。</li>
-        <li>共享/交互方式：通过华为系统级 IAP Kit SDK 与华为支付服务交互。</li>
-      </ul>
-      <p><strong>2. 华为 Wear Engine（华为终端有限公司）</strong></p>
+      <p><strong>华为 Wear Engine（华为终端有限公司）</strong></p>
       <ul>
         <li>涉及信息：完成已配对手机与手表之间连接及永久激活权益同步所必需的通信数据。</li>
-        <li>使用目的：在配套手机端与手表端之间同步永久激活状态。</li>
+        <li>使用目的：在配套手机端《腕趣伴侣》与手表端之间同步永久激活状态。</li>
         <li>共享/交互方式：通过华为系统级 Wear Engine 服务在配对设备间本地通信。</li>
       </ul>
-      <p>除上述为实现购买与权益同步所必需的华为系统服务交互外，《一骰》不接入任何第三方广告或统计 SDK，不向任何其他第三方共享或出售个人信息。</p>
+      <p>除上述为实现权益同步所必需的华为系统服务交互外，手表端《一骰》不直接接入华为 IAP Kit，不接入任何第三方广告或统计 SDK，不向任何其他第三方共享或出售个人信息。手机端购买相关订单与 IAP 处理请参阅《腕趣伴侣》隐私政策。</p>
     </section>
 
     <section aria-labelledby="management">
@@ -127,7 +113,7 @@
 
     <section aria-labelledby="retention">
       <h2 id="retention">十、信息存储地点及期限</h2>
-      <p>开发者没有自建服务器。隐私同意状态、试玩计数、永久激活状态及本地 IAP 交付核验账本仅保存在用户手表本机，并在应用数据存续期间保存；清除应用数据或卸载应用后即被删除。</p>
+      <p>开发者没有自建服务器。隐私同意状态、试玩计数与永久激活布尔状态仅保存在用户手表本机，并在应用数据存续期间保存；清除应用数据或卸载应用后即被删除。</p>
     </section>
 
     <section aria-labelledby="minors">
@@ -143,7 +129,7 @@
 
     <footer>
       <p>本网页为纯静态页面，不部署统计、广告或追踪脚本，也不设置 Cookie。</p>
-      <p><a href="wristdice-privacy-rights.html">查看《一骰》隐私权利说明</a></p>
+      <p><a href="index.html">返回公开说明首页</a>　<a href="wristdice-privacy-rights.html">查看《一骰》隐私权利说明</a></p>
     </footer>
   </main>
 </body>
